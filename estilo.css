@@ -73,6 +73,8 @@ tr:hover td{background:rgba(149,191,71,.04)}
 .p-c{background:rgba(248,113,113,.14);color:var(--bad)}
 .p-i{background:rgba(96,165,250,.14);color:var(--info)}
 .p-n{background:rgba(154,154,146,.12);color:var(--dim)}
+.selos{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.selos .pill{font-size:12px;padding:5px 12px}
 
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
 .note{background:rgba(251,191,36,.07);border:1px solid rgba(251,191,36,.25);border-radius:10px;padding:15px 17px;font-size:14px;margin:16px 0}

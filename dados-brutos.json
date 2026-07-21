@@ -1,741 +1,800 @@
 {
-  "meta": {
-    "pesquisa": "Calcados Masculinos de Couro (modelagem Fiorinni) - Big Five",
-    "data": "2026-07-20",
-    "modo": "profundo",
-    "escopo": "nicho",
-    "referencia_modelada": {
-      "loja": "fiorinni.com",
-      "colecao": "https://fiorinni.com/collections/calcados",
-      "plataforma": "Shopify",
-      "pais": "BR",
-      "produtos_na_colecao": 53,
-      "preco_min_brl": 249.0,
-      "preco_mediana_brl": 389.0,
-      "preco_max_brl": 659.0,
-      "mediana_usd_aprox": 70,
-      "tranco_rank_2026_07_19": 1623064,
-      "tranco_tendencia": "estavel (1.63M ha 30 dias, 1.62M hoje)",
-      "composicao": {
-        "mocassim_loafer": 18,
-        "derby_social": 9,
-        "bota_chelsea_couro": 9,
-        "sandalia_masculina": 7,
-        "tenis_casual_couro": 4,
-        "slip_on": 4
-      },
-      "leitura": "Nao e calcado ortopedico. E calcado masculino de couro/camurca de estilo europeu: loafer, derby, chelsea. Categoria IRP correta = Fashion, Clothing & Accessories."
-    },
-    "benchmark_irp": {
-      "fonte": "IRP Commerce - ecommerce market data",
-      "mes": "junho/2026",
-      "setor": "Fashion, Clothing & Accessories",
-      "conversao_pct": 1.7,
-      "aov_gbp": 85.58,
-      "cpa_pct_receita": 10.62,
-      "nota": "Setor escolhido pela categoria do produto (calcado de moda), nao pelo angulo do anuncio."
-    },
-    "benchmark_midia": {
-      "apparel_cpm_usd": 9.23,
-      "apparel_cpc_usd": 0.45,
-      "ecom_geral_cpm_usd": 10.42,
-      "ecom_geral_cpc_usd": 0.67,
-      "fonte": "benchmarks publicos Meta 2026"
-    },
-    "cambio_usado": {
-      "gbp_usd": 1.34,
-      "eur_usd": 1.09
-    }
+ "meta": {
+  "pesquisa": "Calcados Masculinos de Couro (modelagem Fiorinni) - Big Five",
+  "data": "2026-07-20",
+  "modo": "profundo",
+  "escopo": "nicho",
+  "referencia_modelada": {
+   "loja": "fiorinni.com",
+   "colecao": "https://fiorinni.com/collections/calcados",
+   "plataforma": "Shopify",
+   "pais": "BR",
+   "produtos_na_colecao": 53,
+   "preco_min_brl": 249.0,
+   "preco_mediana_brl": 389.0,
+   "preco_max_brl": 659.0,
+   "mediana_usd_aprox": 70,
+   "tranco_rank_2026_07_19": 1623064,
+   "tranco_tendencia": "estavel (1.63M ha 30 dias, 1.62M hoje)",
+   "composicao": {
+    "mocassim_loafer": 18,
+    "derby_social": 9,
+    "bota_chelsea_couro": 9,
+    "sandalia_masculina": 7,
+    "tenis_casual_couro": 4,
+    "slip_on": 4
+   },
+   "leitura": "Nao e calcado ortopedico. E calcado masculino de couro/camurca de estilo europeu: loafer, derby, chelsea. Categoria IRP correta = Fashion, Clothing & Accessories."
   },
-  "angulos_de_busca_testados": [
-    {
-      "tipo": "produto",
-      "termo": "mens leather loafers",
-      "pais": "US",
-      "anuncios_ativos": 93
-    },
-    {
-      "tipo": "produto",
-      "termo": "mens chelsea boots leather",
-      "pais": "US",
-      "anuncios_ativos": 16
-    },
-    {
-      "tipo": "produto",
-      "termo": "mens suede loafers",
-      "pais": "GB",
-      "anuncios_ativos": 37
-    },
-    {
-      "tipo": "produto",
-      "termo": "mens oxford derby dress shoes",
-      "pais": "US",
-      "anuncios_ativos": 4
-    },
-    {
-      "tipo": "mecanismo",
-      "termo": "handmade goodyear welted leather shoes men",
-      "pais": "US",
-      "anuncios_ativos": 1
-    },
-    {
-      "tipo": "situacao",
-      "termo": "mens dress shoes office work all day comfort",
-      "pais": "US",
-      "anuncios_ativos": 380,
-      "descartado": true,
-      "motivo_descarte": "Contaminacao total. Os 380 resultados sao audioseries da Pocket FM, dramas de IA e suplementos. Zero anuncios de calcado. O matching largo da Ad Library cruzou vocabulario de escritorio/conforto com ficcao romantica."
-    },
-    {
-      "tipo": "amplo_por_pais",
-      "termo": "mens leather shoes loafers boots",
-      "pais": "US",
-      "anuncios_ativos": 21
-    },
-    {
-      "tipo": "amplo_por_pais",
-      "termo": "mens leather shoes loafers boots",
-      "pais": "GB",
-      "anuncios_ativos": 11
-    },
-    {
-      "tipo": "amplo_por_pais",
-      "termo": "mens leather shoes loafers boots",
-      "pais": "CA",
-      "anuncios_ativos": 15
-    },
-    {
-      "tipo": "amplo_por_pais",
-      "termo": "mens leather shoes loafers boots",
-      "pais": "AU",
-      "anuncios_ativos": 15
-    },
-    {
-      "tipo": "amplo_por_pais",
-      "termo": "mens leather shoes loafers boots",
-      "pais": "NZ",
-      "anuncios_ativos": 1
-    }
-  ],
-  "aviso_trafego_invalido": "O trafego-similarweb.json contem entradas para divinch.com (20K) e carruccishoes.com (sem dados). ESSES DOIS NAO DEVEM SER USADOS: sao os dominios que inferi errado pelo nome da marca (ver ERRO_DE_METODO_CORRIGIDO nas lojas divinch e carrucci). O 20K de divinch.com e o trafego do site de venda de dominio, nao da loja. O gerador ja os ignora porque o campo 'dominio' dessas duas lojas esta como 'NAO VERIFICADO'.",
-  "mercado_por_pais": {
-    "metodo": "Ad Library PUBLICA (contagem por palavra-chave), navegador real. 5 termos por pais, mesmos termos em ingles no Big Five inteiro. Estes numeros SAO comparaveis entre si (mesmo metodo, mesmos termos), mas NAO sao comparaveis com as contagens por page_id do MCP.",
-    "data": "2026-07-20",
-    "por_termo": {
-      "US": {
-        "mens leather loafers": 91,
-        "mens chelsea boots": 24,
-        "mens dress shoes": 570,
-        "mens leather sneakers": 260,
-        "italian leather shoes men": 870,
-        "total": 1815
-      },
-      "AU": {
-        "mens leather loafers": 44,
-        "mens chelsea boots": 11,
-        "mens dress shoes": 280,
-        "mens leather sneakers": 33,
-        "italian leather shoes men": 460,
-        "total": 828
-      },
-      "GB": {
-        "mens leather loafers": 48,
-        "mens chelsea boots": 53,
-        "mens dress shoes": 290,
-        "mens leather sneakers": 72,
-        "italian leather shoes men": 260,
-        "total": 723
-      },
-      "CA": {
-        "mens leather loafers": 41,
-        "mens chelsea boots": 15,
-        "mens dress shoes": 140,
-        "mens leather sneakers": 45,
-        "italian leather shoes men": 360,
-        "total": 601
-      },
-      "NZ": {
-        "mens leather loafers": 16,
-        "mens chelsea boots": 7,
-        "mens dress shoes": 130,
-        "mens leather sneakers": 22,
-        "italian leather shoes men": 41,
-        "total": 216
-      }
-    },
-    "ranking_por_volume": [
-      "US 1815",
-      "AU 828",
-      "GB 723",
-      "CA 601",
-      "NZ 216"
-    ],
-    "leitura": "US e o maior mercado de longe (2,2x o segundo). O termo 'italian leather shoes men' domina em todo lugar (870 no US), o que confirma que o angulo estetico italiano da Fiorinni tem mercado grande em ingles. 'mens dress shoes' e o segundo maior em todo pais. Ja 'mens leather loafers' e 'mens chelsea boots' sao termos pequenos: sao produto, nao situacao. AU aparece surpreendentemente forte (2o lugar), puxado por dress shoes e italian leather. GB tem o unico caso onde chelsea boots pesa (53, o dobro do US), coerente com o clima e a cultura de bota do UK."
+  "benchmark_irp": {
+   "fonte": "IRP Commerce - ecommerce market data",
+   "mes": "junho/2026",
+   "setor": "Fashion, Clothing & Accessories",
+   "conversao_pct": 1.7,
+   "aov_gbp": 85.58,
+   "cpa_pct_receita": 10.62,
+   "nota": "Setor escolhido pela categoria do produto (calcado de moda), nao pelo angulo do anuncio."
   },
-  "nota_metodologica_busca": "O MCP oficial da Meta faz matching AND-like: quanto mais palavras, menor a contagem. Por isso as contagens por termo NAO medem tamanho de mercado, so servem para descobrir anunciantes. A medicao de tamanho de mercado foi feita a parte, pela Ad Library publica (contagem por palavra-chave), e os dois numeros nao sao comparaveis entre si.",
-  "lojas": {
-    "beckett-simonon": {
-      "nome": "Beckett Simonon",
-      "dominio": "beckettsimonon.com",
-      "pais_base": "US",
-      "page_id": "413026312096053",
-      "plataforma": "Shopify",
-      "wayback_primeira_captura": "2012-11-12",
-      "idade_dominio_anos": 13.7,
-      "midia": {
-        "ativos": 207,
-        "historico": 212,
-        "sobrevivencia_pct": 97.6,
-        "janela_amostra_dias": 7.01,
-        "ads_por_dia": 7.1,
-        "ads_por_semana": 50.0,
-        "ads_por_mes": 214,
-        "criativos_unicos_amostra": 7,
-        "unicos_por_semana": 7.0,
-        "duplicacao": 7.14,
-        "janela_valida": true,
-        "moedas": [
-          "USD"
-        ],
-        "headlines_ativas": [
-          "Only $149 a Pair",
-          "Two Pairs of Handcrafted Sneakers for Only $229!",
-          "Flash Sale: Now $149 (reg. $219)",
-          "Shop the Handcrafted Loafer Sale Now",
-          "Get 2 Pairs for Only $359!",
-          "Bundle Up and Save!",
-          "Promo ends soon"
-        ]
-      },
-      "catalogo": {
-        "produtos_validos": 248,
-        "produtos_calcado": 216,
-        "pct_calcado": 87,
-        "ticket_min": 22.0,
-        "ticket_mediana_calcado": 224.0,
-        "ticket_max": 329.0,
-        "moeda": "USD",
-        "primeiro_produto": "2019-10-04",
-        "ultimo_produto": "2026-07-03",
-        "tipos": {
-          "Casual Shoe": 83,
-          "Sneakers": 50,
-          "Boot": 47,
-          "Dress Shoe": 17,
-          "Slippers": 6
-        },
-        "campeao": {
-          "titulo": "Dean Oxfords - full-grain leather",
-          "preco": 239,
-          "ancora": null
-        }
-      },
-      "oferta": {
-        "core_usd": "219 a 269 (loafers 219-239, oxfords 239, chelsea 269)",
-        "promo_ativa": "Today's Deal: $149 a pair (novos modelos) - reg. $219",
-        "desconto_pct": 32,
-        "bundles": [
-          "2 pares por $359",
-          "2 sneakers por $229"
-        ],
-        "frete": "Frete e devolucao gratis nos EUA",
-        "garantia": "30-day money back guarantee",
-        "warranty": "1-Year warranty against defects",
-        "isca": "15% off na primeira compra (captura de e-mail / VIP list)",
-        "mecanismo": "MADE TO ORDER - cada par e produzido sob encomenda, o que permite preco menor sem estoque parado",
-        "urgencia": "Limited time offer / Promo ends soon"
-      },
-      "trafego_ver": "trafego-similarweb.json",
-      "stack": [
-        "Okendo",
-        "Klaviyo",
-        "Attentive",
-        "Gorgias",
-        "Triple Whale",
-        "Klarna",
-        "Afterpay",
-        "GTM",
-        "TikTok",
-        "Pinterest",
-        "Snapchat"
-      ],
-      "reviews": {
-        "contagem_verificada": null,
-        "app": "Okendo",
-        "obs": "Nenhuma contagem publica exposta no JSON-LD nem no widget. Nao foi possivel derivar pedidos."
-      },
-      "veredito": "MODELAR",
-      "por_que": "E o espelho quase exato da Fiorinni no mercado US: 87% do catalogo e calcado masculino de couro (derby, oxford, loafer, chelsea), ticket de catalogo $224, e roda apenas 7 criativos unicos por semana. Sobrevivencia de 97,6% significa que quase nada e descartado: a operacao achou o que funciona e mantem no ar. O playbook inteiro cabe em uma frase: um preco ancora, um desconto agressivo e dois bundles."
-    },
-    "thursday": {
-      "nome": "Thursday Boot Company",
-      "dominio": "thursdayboots.com",
-      "pais_base": "US",
-      "page_id": "249533715240484",
-      "plataforma": "Shopify",
-      "wayback_primeira_captura": "2014-10-22",
-      "idade_dominio_anos": 11.7,
-      "midia": {
-        "ativos": 1456,
-        "historico": 2309,
-        "sobrevivencia_pct": 63.1,
-        "janela_amostra_dias": 8.93,
-        "ads_por_dia": 5.6,
-        "ads_por_semana": 39.2,
-        "ads_por_mes": 168,
-        "criativos_unicos_amostra": 27,
-        "unicos_por_semana": 21.2,
-        "duplicacao": 1.85,
-        "janela_valida": true,
-        "moedas": [
-          "USD"
-        ],
-        "headlines_ativas": [
-          "Thursday Boots | Highest Quality x Honest Prices",
-          "THURSDAY | 125,000+ 5-Star Reviews",
-          "The Captain - Black Coffee",
-          "The StormKing(R) Captain",
-          "The President - Mocha Suede",
-          "Thursdays | Comfortable x Versatile x Durable",
-          "The Western Collection"
-        ]
-      },
-      "catalogo": {
-        "produtos_validos": 220,
-        "produtos_calcado": 107,
-        "pct_calcado": 48,
-        "ticket_min": 18.0,
-        "ticket_mediana_calcado": 140.0,
-        "ticket_max": 349.0,
-        "moeda": "USD",
-        "primeiro_produto": "2025-06-06",
-        "ultimo_produto": "2026-07-17",
-        "tipos": {
-          "boots": 36,
-          "Shoes": 31,
-          "Sneakers": 26,
-          "Shoe Care": 6,
-          "Shirts": 5
-        },
-        "campeao": {
-          "titulo": "The Captain - Black Coffee (bota carro-chefe)",
-          "preco": 199,
-          "ancora": null
-        }
-      },
-      "oferta": {
-        "core_usd": "~199 (botas), catalogo de calcado com mediana 140",
-        "posicionamento": "Highest Quality x Honest Prices - ataca a margem das grifes",
-        "prova_social_no_anuncio": "125.000+ 5-Star Reviews",
-        "extensao": "Vende tambem jaquetas, camisas, meias e shoe care (52% do catalogo nao e calcado)"
-      },
-      "trafego_ver": "trafego-similarweb.json",
-      "stack": [
-        "Yotpo",
-        "Klaviyo",
-        "Attentive",
-        "Postscript",
-        "Rebuy",
-        "Pinterest",
-        "Snapchat"
-      ],
-      "reviews": {
-        "contagem_verificada": null,
-        "alegacao_home": 34537,
-        "alegacao_anuncio": "125.000+",
-        "app": "Yotpo",
-        "amostra_verificada": "60 reviews somando 4 produtos (piso, nao total)",
-        "DISCREPANCIA": "O anuncio alega 125.000+ reviews enquanto a propria home declara 34.537. Diferenca de 3,6x entre a peca de midia e o site. Nenhum dos dois foi confirmado por API. Nao derivei nenhum numero de pedidos a partir disso."
-      },
-      "veredito": "OBSERVAR",
-      "por_que": "1.456 anuncios ativos e 2,7M de visitas mensais colocam a Thursday fora do alcance de uma operacao entrante: o fosso e a marca construida em 11 anos, nao o criativo. Serve como referencia de posicionamento (preco honesto contra grife) e como prova de que o mercado US suporta ticket de $199 em bota de couro, mas nao como alvo de modelagem direta."
-    },
-    "oswin-hyde": {
-      "nome": "Oswin Hyde",
-      "dominio": "oswinhyde.com",
-      "pais_base": "GB",
-      "page_id": "205854043356795",
-      "plataforma": "Shopify",
-      "wayback_primeira_captura": "2020-08-08",
-      "idade_dominio_anos": 5.9,
-      "midia": {
-        "ativos": 116,
-        "historico": 498,
-        "sobrevivencia_pct": 23.3,
-        "janela_amostra_dias": 28.93,
-        "ads_por_dia": 1.7,
-        "ads_por_semana": 12.1,
-        "ads_por_mes": 52,
-        "criativos_unicos_amostra": 14,
-        "unicos_por_semana": 3.4,
-        "duplicacao": 3.57,
-        "janela_valida": true,
-        "moedas": [
-          "GBP"
-        ],
-        "headlines_ativas": [
-          "Up To 65% Off With Code: EXTRA15",
-          "Made to be worn, not just admired.",
-          "Spring, simplified.",
-          "Pack One Pair. Wear Them Everywhere.",
-          "Winston Cherry / Winston Tan (catalogo dinamico)"
-        ]
-      },
-      "catalogo": {
-        "produtos_validos": 250,
-        "produtos_calcado": 131,
-        "pct_calcado": 52,
-        "ticket_min": 49.0,
-        "ticket_mediana_calcado": 89.0,
-        "ticket_max": 99.0,
-        "moeda": "GBP",
-        "primeiro_produto": "2025-05-26",
-        "ultimo_produto": "2026-07-18",
-        "tipos": {
-          "Shoes": 60,
-          "Loafers": 28,
-          "Sandals": 21,
-          "Boots": 14,
-          "Sneakers": 8
-        },
-        "campeao": {
-          "titulo": "Winston Tan - Leather Brogue Lace-up Smart Shoes",
-          "preco": 79,
-          "ancora": 120
-        }
-      },
-      "oferta": {
-        "core_gbp": "69 a 89, ancorado em 120 a 130",
-        "desconto_pct": "26% a 47% (declarado ate 65%)",
-        "cupom": "EXTRA15 - 15% adicional sobre o ja descontado",
-        "frete": "Frete gratis acima de GBP 75",
-        "garantia": "Hassle free returns / Satisfied or refunded (prazo exato nao publicado na home)",
-        "urgencia": "Nenhuma. Sem countdown, sem escassez, sem prazo de fim de promocao.",
-        "bundles": "Nenhum bundle ou multi-buy identificado"
-      },
-      "trafego_ver": "trafego-similarweb.json",
-      "stack": [
-        "Judge.me",
-        "Klaviyo",
-        "Triple Whale",
-        "Klarna"
-      ],
-      "reviews": {
-        "contagem_verificada": null,
-        "app": "Judge.me",
-        "obs": "API do Judge.me exige token do lojista. JSON-LD das PDPs nao expos aggregateRating."
-      },
-      "veredito": "MODELAR",
-      "por_que": "E a loja com o ticket mais proximo da Fiorinni: mediana GBP 89 contra R$ 389 (~GBP 55) da referencia, na mesma categoria de derby, brogue, oxford e loafer masculino. Roda a operacao inteira com 3,4 criativos unicos por semana e um unico mecanismo de oferta (ancora alta + cupom), sem bundle e sem urgencia. Prova que da para operar esse nicho no UK com estrutura pequena, e mostra exatamente onde ela deixa dinheiro na mesa."
-    },
-    "aurelien": {
-      "nome": "Aurélien",
-      "dominio": "aurelien.com",
-      "pais_base": "EU (FR/IT)",
-      "page_id": "361800763976306",
-      "plataforma": "custom (nao Shopify)",
-      "wayback_primeira_captura": "2001-04-01",
-      "idade_dominio_anos": null,
-      "nota_idade": "A captura de 2001 e do dominio, nao da marca. Nao usei isso como idade de operacao. A idade real da marca Aurelien nao foi verificada.",
-      "midia": {
-        "ativos": 539,
-        "historico": 8339,
-        "sobrevivencia_pct": 6.5,
-        "janela_amostra_dias": null,
-        "ads_por_dia": null,
-        "ads_por_semana": null,
-        "ads_por_mes": null,
-        "criativos_unicos_amostra": null,
-        "unicos_por_semana": null,
-        "duplicacao": null,
-        "janela_valida": false,
-        "lacuna_cadencia": "Terceira chamada (page_ids + ACTIVE + limit=50) nao executada para esta pagina. Priorizei as tres lojas com veredito de modelagem. Impacto: nao sei o ritmo de teste semanal da Aurelien, so o volume acumulado.",
-        "moedas": [
-          "EUR"
-        ],
-        "headlines_ativas": [
-          "Aurelien Driving Shoes",
-          "Discover our Yacht Loafers"
-        ]
-      },
-      "catalogo": {
-        "produtos_validos": null,
-        "pct_calcado": null,
-        "ticket_mediana_calcado": null,
-        "lacuna": "products.json bloqueado. Tentativas: /products.json (0 bytes), /collections/all/products.json (10 bytes), header check (sem assinatura Shopify). A loja nao roda Shopify, entao o endpoint nao existe. Nao raspei via Playwright por limite de tempo desta rodada."
-      },
-      "oferta": {
-        "lacuna": "Nao coletada. Sem catalogo estruturado e sem WebFetch bem-sucedido nesta rodada."
-      },
-      "trafego_ver": "trafego-similarweb.json",
-      "stack": [
-        "Klaviyo",
-        "Triple Whale",
-        "Klarna",
-        "GTM",
-        "TikTok"
-      ],
-      "reviews": {
-        "contagem_verificada": null
-      },
-      "veredito": "OBSERVAR",
-      "por_que": "8.339 anuncios no historico com apenas 6,5% sobrevivendo e o retrato de uma operacao que queima criativo em volume industrial. Isso exige orcamento e equipe de producao que uma entrada nao tem. Interessa como prova de que o mercado europeu de loafer/driving shoe masculino sustenta gasto pesado, mas o metodo dela nao e replicavel no seu porte."
-    },
-    "girotti": {
-      "nome": "Girotti Custom-made shoes",
-      "dominio": "girotti.com",
-      "pais_base": "EU (RO/IT)",
-      "page_id": "1174043756018390",
-      "plataforma": "custom (nginx, nao Shopify)",
-      "captura_bloqueada": "O site devolve 403 Forbidden tanto para curl quanto para o Playwright. Nao foi possivel capturar print de home, PDP nem carrinho. So o print do SimilarWeb serve de evidencia visual.",
-      "wayback_primeira_captura": null,
-      "midia": {
-        "ativos": 383,
-        "historico": 1991,
-        "sobrevivencia_pct": 19.2,
-        "ads_por_dia": null,
-        "criativos_unicos_amostra": null,
-        "duplicacao": null,
-        "janela_valida": false,
-        "lacuna_cadencia": "Terceira chamada nao executada. Mesma priorizacao das lojas de modelagem.",
-        "moedas": [
-          "USD",
-          "EUR"
-        ]
-      },
-      "catalogo": {
-        "lacuna": "products.json bloqueado (146 e 548 bytes de resposta vazia). Plataforma propria."
-      },
-      "oferta": {
-        "modelo": "Custom-made / personalizacao total do sapato pelo cliente (cor, couro, sola, monograma)"
-      },
-      "trafego_ver": "trafego-similarweb.json",
-      "stack": [],
-      "veredito": "OBSERVAR",
-      "por_que": "Modelo de negocio diferente do da Fiorinni: sapato customizado sob medida, com configurador na PDP. Nao da para modelar com catalogo de fornecedor pronto, porque o valor esta na fabrica propria e no configurador. Vale como referencia de que personalizacao sustenta ticket alto nesse nicho."
-    },
-    "scarosso": {
-      "nome": "Scarosso",
-      "dominio": "scarosso.com",
-      "pais_base": "IT/DE",
-      "page_id": "123229414402292",
-      "plataforma": "custom (nginx)",
-      "wayback_primeira_captura": "2010-11-27",
-      "idade_dominio_anos": 15.6,
-      "midia": {
-        "ativos": 55,
-        "historico": 763,
-        "sobrevivencia_pct": 7.2,
-        "ads_por_dia": null,
-        "duplicacao": null,
-        "janela_valida": false,
-        "lacuna_cadencia": "Terceira chamada nao executada.",
-        "moedas": [
-          "EUR"
-        ]
-      },
-      "catalogo": {
-        "lacuna": "products.json bloqueado (178 bytes)."
-      },
-      "trafego_ver": "trafego-similarweb.json",
-      "stack": [],
-      "veredito": "OBSERVAR",
-      "por_que": "Marca italiana estabelecida ha mais de uma decada, com sobrevivencia de criativo em 7,2%. Opera no mesmo estilo de produto da Fiorinni (loafer e sapato elegante italiano), mas no mercado EUR e com nome ja construido. Referencia de estetica e de nomenclatura de produto, nao de metodo de aquisicao."
-    },
-    "divinch": {
-      "nome": "DiVinch",
-      "dominio": "NAO VERIFICADO",
-      "dominio_testado_e_invalidado": "divinch.com",
-      "ERRO_DE_METODO_CORRIGIDO": "Eu inferi o dominio pelo nome da marca em vez de extrair do link de saida do anuncio. O print da home provou o erro: divinch.com e uma pagina de dominio a venda ('divinch.com - Premium Virtual Real Estate'), nao a loja. Consequencia: os dados de plataforma (LiteSpeed), Wayback e trafego que eu havia coletado para esse dominio sao de outro site e foram DESCARTADOS. Os numeros de midia paga (36 ativos / 36 historico) continuam validos porque vieram do page_id, nao do dominio. Para achar o dominio real seria preciso decodificar o parametro 'u' do link l.facebook.com nos cards da Ad Library publica, o que nao foi feito nesta rodada.",
-      "pais_base": "US",
-      "page_id": "101560568049161",
-      "plataforma": "NAO VERIFICADA",
-      "wayback_primeira_captura": null,
-      "midia": {
-        "ativos": 36,
-        "historico": 36,
-        "sobrevivencia_pct": 100.0,
-        "ads_por_dia": null,
-        "duplicacao": null,
-        "janela_valida": false,
-        "lacuna_cadencia": "Terceira chamada nao executada.",
-        "moedas": [
-          "USD"
-        ],
-        "headlines_ativas": [
-          "Not Your Ordinary Dress Shoe",
-          "Men's Crocodile Leather Loafers",
-          "Black Python Oxford"
-        ]
-      },
-      "catalogo": {
-        "lacuna": "products.json indisponivel (nao e Shopify)."
-      },
-      "trafego_ver": "trafego-similarweb.json",
-      "stack": [],
-      "veredito": "OBSERVAR",
-      "por_que": "Sobrevivencia de 100% com 36 anuncios e historico igual ao ativo: a operacao comecou agora e ainda nao descartou nada. E cedo demais para dizer se funciona. O angulo dela e exotico (crocodilo, python) e mira ticket alto, o que e um territorio adjacente ao da Fiorinni, nao o mesmo. Vale revisitar em 60 dias: se os 36 continuarem ativos, validou."
-    },
-    "carrucci": {
-      "nome": "Carrucci Shoes",
-      "dominio": "NAO VERIFICADO",
-      "dominio_testado_e_invalidado": "carruccishoes.com",
-      "ERRO_DE_METODO_CORRIGIDO": "Mesmo erro da DiVinch: dominio inferido pelo nome da marca. O print da home devolveu uma pagina do Google, nao a loja. Os dados de Wayback (2024-06-19) e plataforma referentes a esse dominio foram DESCARTADOS. Os 19 ativos / 19 historico continuam validos porque vieram do page_id.",
-      "pais_base": "US",
-      "page_id": "404942142894402",
-      "plataforma": "NAO VERIFICADA",
-      "wayback_primeira_captura": null,
-      "midia": {
-        "ativos": 19,
-        "historico": 19,
-        "sobrevivencia_pct": 100.0,
-        "ads_por_dia": null,
-        "duplicacao": null,
-        "janela_valida": false,
-        "lacuna_cadencia": "Terceira chamada nao executada.",
-        "moedas": [
-          "USD"
-        ],
-        "headlines_ativas": [
-          "Buy Men's Designer Dress Shoes Online",
-          "Burnished Wholecut Loafer Lightweight Sole",
-          "Lug Sole Chelsea Boot with Wingtip Toe",
-          "Men's Patina Chelsea Boot"
-        ]
-      },
-      "catalogo": {
-        "lacuna": "products.json indisponivel (nao e Shopify)."
-      },
-      "trafego_ver": "trafego-similarweb.json",
-      "stack": [],
-      "veredito": "IGNORAR",
-      "por_que": "19 anuncios ativos e abaixo do corte de 25 do gate de eliminacao. Historico igual ao ativo indica que nunca escalou nem otimizou. Catalogo bate com a categoria (wholecut, chelsea, patina), mas nao ha evidencia de operacao com orcamento relevante."
-    },
-    "goodwin-smith": {
-      "nome": "Goodwin Smith",
-      "dominio": "goodwinsmith.co.uk",
-      "pais_base": "GB",
-      "page_id": "273258669477774",
-      "plataforma": "Shopify",
-      "wayback_primeira_captura": "2013-06-15",
-      "idade_dominio_anos": 13.1,
-      "midia": {
-        "ativos": 19,
-        "historico": 162,
-        "sobrevivencia_pct": 11.7,
-        "ads_por_dia": null,
-        "duplicacao": null,
-        "janela_valida": false,
-        "lacuna_cadencia": "Terceira chamada nao executada.",
-        "moedas": [
-          "GBP"
-        ],
-        "headlines_ativas": [
-          "MEN'S LOAFERS",
-          "MARGOT BROWN SUEDE LOAFER (feminino)",
-          "MARGOT TAN SUEDE LOAFER (feminino)"
-        ]
-      },
-      "catalogo": {
-        "produtos_validos": 69,
-        "produtos_calcado": 53,
-        "pct_calcado": 76,
-        "ticket_min": 275.0,
-        "ticket_mediana_calcado": 300.0,
-        "ticket_max": 695.0,
-        "moeda": "GBP",
-        "RESSALVA": "O ticket lido no products.json (mediana GBP 300, max GBP 695) esta muito acima do posicionamento publico conhecido da marca e o catalogo contem 26 entradas com codigo de SKU no lugar do titulo e preco de GBP 1. Ha forte suspeita de que o feed exposto seja de atacado ou esteja corrompido. NAO usei este ticket em nenhuma comparacao nem em nenhum calculo financeiro.",
-        "tipos": {
-          "(vazio)": 26,
-          "Loafers": 16,
-          "Trainers": 4,
-          "Shoes": 3,
-          "Monk Straps": 2
-        }
-      },
-      "trafego_ver": "trafego-similarweb.json",
-      "stack": [
-        "Judge.me",
-        "Klarna",
-        "Pinterest",
-        "Snapchat",
-        "TikTok"
-      ],
-      "reviews": {
-        "contagem_verificada": null,
-        "alegacao_home": 3233,
-        "app": "Judge.me",
-        "obs": "Alegacao de home, nao verificada por API. Nao derivei pedidos."
-      },
-      "veredito": "IGNORAR",
-      "por_que": "19 anuncios ativos, abaixo do corte de 25. Alem disso os tres criativos ativos que consegui ler promovem loafer FEMININO (linha MARGOT), o que tira a loja do avatar do projeto. O catalogo tem ticket inconsistente e nao e confiavel. Nao serve nem de referencia de preco."
-    },
-    "stepthetop": {
-      "nome": "Stepthetop",
-      "dominio": "stepthetop.com",
-      "pais_base": "US",
-      "page_id": "704853672704433",
-      "plataforma": "Shopify",
-      "wayback_primeira_captura": null,
-      "midia": {
-        "ativos": 37,
-        "historico": 639,
-        "sobrevivencia_pct": 5.8,
-        "ads_por_dia": null,
-        "duplicacao": null,
-        "janela_valida": false,
-        "moedas": [
-          "USD"
-        ],
-        "headlines_ativas": [
-          "Comfort For Long Days On Your Feet",
-          "Men's Casual Leather Fashion Loafers - Slip-On, Waterproof, Wide Toe Box with Arch Support"
-        ]
-      },
-      "catalogo": {
-        "amostra_produto_campeao": [
-          {
-            "titulo": "The 2-Second Shoe | Zero Bending, Zero Lacing | Podiatrist-Grade",
-            "preco": 51.99
-          },
-          {
-            "titulo": "The No-Bend Shoe | Orthopedic Support | Wide Toe | 60-Day Comfort",
-            "preco": 51.99
-          },
-          {
-            "titulo": "The No-Lace Boot | Zip In, Stand All Day",
-            "preco": 51.99
-          },
-          {
-            "titulo": "(Medical Certification) Men's Orthopedic Genuine Leather Shoes",
-            "preco": 45.99
-          }
-        ]
-      },
-      "stack": [
-        "Judge.me",
-        "Loox",
-        "Vitals",
-        "Recharge",
-        "Klarna",
-        "TikTok",
-        "Pinterest"
-      ],
-      "reviews": {
-        "contagem_verificada": null,
-        "alegacao_home": 138,
-        "obs": "Alegacao de home, nao verificada."
-      },
-      "veredito": "FORA DO ESCOPO",
-      "por_que": "Entrou na amostra pelo termo 'mens leather loafers', mas o catalogo real e calcado ORTOPEDICO e de conforto: 'The No-Bend Shoe', 'Podiatrist-Grade', 'Medical Certification', 'Orthopedic Support', com ticket de $45 a $52. Isso e outro nicho, com outro comprador (dor fisica) e outro ticket. Nao usei esta loja em nenhuma comparacao de ticket, em nenhuma media do nicho e em nenhuma recomendacao da estrategia."
-    }
+  "benchmark_midia": {
+   "apparel_cpm_usd": 9.23,
+   "apparel_cpc_usd": 0.45,
+   "ecom_geral_cpm_usd": 10.42,
+   "ecom_geral_cpc_usd": 0.67,
+   "fonte": "benchmarks publicos Meta 2026"
   },
-  "contaminacao_da_amostra": {
-    "descricao": "Duas fontes de ruido relevantes apareceram neste levantamento e ficam registradas porque distorcem qualquer leitura automatica do nicho.",
-    "casos": [
-      "O termo de situacao 'mens dress shoes office work all day comfort' devolveu 380 anuncios, todos de audioserie romantica (Pocket FM, Lereader, Daily Drama Clip) e suplemento. Zero de calcado.",
-      "A Stepthetop entrou por palavra-chave de loafer mas vende calcado ortopedico de $52. Marcada FORA DO ESCOPO.",
-      "Diversos resultados eram revendedor de marca alheia (Amazon, Ruze Shoes, TOWER London, LITB, LimeRoad) ou vendedor individual de marketplace (perfis pessoais revendendo Alden, Ferragamo, Johnston & Murphy). Todos eliminados pelo criterio de marca propria e loja propria."
-    ]
+  "cambio_usado": {
+   "gbp_usd": 1.34,
+   "eur_usd": 1.09
   }
+ },
+ "angulos_de_busca_testados": [
+  {
+   "tipo": "produto",
+   "termo": "mens leather loafers",
+   "pais": "US",
+   "anuncios_ativos": 93
+  },
+  {
+   "tipo": "produto",
+   "termo": "mens chelsea boots leather",
+   "pais": "US",
+   "anuncios_ativos": 16
+  },
+  {
+   "tipo": "produto",
+   "termo": "mens suede loafers",
+   "pais": "GB",
+   "anuncios_ativos": 37
+  },
+  {
+   "tipo": "produto",
+   "termo": "mens oxford derby dress shoes",
+   "pais": "US",
+   "anuncios_ativos": 4
+  },
+  {
+   "tipo": "mecanismo",
+   "termo": "handmade goodyear welted leather shoes men",
+   "pais": "US",
+   "anuncios_ativos": 1
+  },
+  {
+   "tipo": "situacao",
+   "termo": "mens dress shoes office work all day comfort",
+   "pais": "US",
+   "anuncios_ativos": 380,
+   "descartado": true,
+   "motivo_descarte": "Contaminacao total. Os 380 resultados sao audioseries da Pocket FM, dramas de IA e suplementos. Zero anuncios de calcado. O matching largo da Ad Library cruzou vocabulario de escritorio/conforto com ficcao romantica."
+  },
+  {
+   "tipo": "amplo_por_pais",
+   "termo": "mens leather shoes loafers boots",
+   "pais": "US",
+   "anuncios_ativos": 21
+  },
+  {
+   "tipo": "amplo_por_pais",
+   "termo": "mens leather shoes loafers boots",
+   "pais": "GB",
+   "anuncios_ativos": 11
+  },
+  {
+   "tipo": "amplo_por_pais",
+   "termo": "mens leather shoes loafers boots",
+   "pais": "CA",
+   "anuncios_ativos": 15
+  },
+  {
+   "tipo": "amplo_por_pais",
+   "termo": "mens leather shoes loafers boots",
+   "pais": "AU",
+   "anuncios_ativos": 15
+  },
+  {
+   "tipo": "amplo_por_pais",
+   "termo": "mens leather shoes loafers boots",
+   "pais": "NZ",
+   "anuncios_ativos": 1
+  }
+ ],
+ "aviso_trafego_invalido": "O trafego-similarweb.json contem entradas para divinch.com (20K) e carruccishoes.com (sem dados). ESSES DOIS NAO DEVEM SER USADOS: sao os dominios que inferi errado pelo nome da marca (ver ERRO_DE_METODO_CORRIGIDO nas lojas divinch e carrucci). O 20K de divinch.com e o trafego do site de venda de dominio, nao da loja. O gerador ja os ignora porque o campo 'dominio' dessas duas lojas esta como 'NAO VERIFICADO'.",
+ "mercado_por_pais": {
+  "metodo": "Ad Library PUBLICA (contagem por palavra-chave), navegador real. 5 termos por pais, mesmos termos em ingles no Big Five inteiro. Estes numeros SAO comparaveis entre si (mesmo metodo, mesmos termos), mas NAO sao comparaveis com as contagens por page_id do MCP.",
+  "data": "2026-07-20",
+  "por_termo": {
+   "US": {
+    "mens leather loafers": 91,
+    "mens chelsea boots": 24,
+    "mens dress shoes": 570,
+    "mens leather sneakers": 260,
+    "italian leather shoes men": 870,
+    "total": 1815
+   },
+   "AU": {
+    "mens leather loafers": 44,
+    "mens chelsea boots": 11,
+    "mens dress shoes": 280,
+    "mens leather sneakers": 33,
+    "italian leather shoes men": 460,
+    "total": 828
+   },
+   "GB": {
+    "mens leather loafers": 48,
+    "mens chelsea boots": 53,
+    "mens dress shoes": 290,
+    "mens leather sneakers": 72,
+    "italian leather shoes men": 260,
+    "total": 723
+   },
+   "CA": {
+    "mens leather loafers": 41,
+    "mens chelsea boots": 15,
+    "mens dress shoes": 140,
+    "mens leather sneakers": 45,
+    "italian leather shoes men": 360,
+    "total": 601
+   },
+   "NZ": {
+    "mens leather loafers": 16,
+    "mens chelsea boots": 7,
+    "mens dress shoes": 130,
+    "mens leather sneakers": 22,
+    "italian leather shoes men": 41,
+    "total": 216
+   }
+  },
+  "ranking_por_volume": [
+   "US 1815",
+   "AU 828",
+   "GB 723",
+   "CA 601",
+   "NZ 216"
+  ],
+  "leitura": "US e o maior mercado de longe (2,2x o segundo). O termo 'italian leather shoes men' domina em todo lugar (870 no US), o que confirma que o angulo estetico italiano da Fiorinni tem mercado grande em ingles. 'mens dress shoes' e o segundo maior em todo pais. Ja 'mens leather loafers' e 'mens chelsea boots' sao termos pequenos: sao produto, nao situacao. AU aparece surpreendentemente forte (2o lugar), puxado por dress shoes e italian leather. GB tem o unico caso onde chelsea boots pesa (53, o dobro do US), coerente com o clima e a cultura de bota do UK."
+ },
+ "nota_metodologica_busca": "O MCP oficial da Meta faz matching AND-like: quanto mais palavras, menor a contagem. Por isso as contagens por termo NAO medem tamanho de mercado, so servem para descobrir anunciantes. A medicao de tamanho de mercado foi feita a parte, pela Ad Library publica (contagem por palavra-chave), e os dois numeros nao sao comparaveis entre si.",
+ "lojas": {
+  "beckett-simonon": {
+   "nome": "Beckett Simonon",
+   "dominio": "beckettsimonon.com",
+   "pais_base": "US",
+   "page_id": "413026312096053",
+   "plataforma": "Shopify",
+   "wayback_primeira_captura": "2012-11-12",
+   "idade_dominio_anos": 13.7,
+   "midia": {
+    "ativos": 207,
+    "historico": 212,
+    "sobrevivencia_pct": 97.6,
+    "janela_amostra_dias": 7.01,
+    "ads_por_dia": 7.1,
+    "ads_por_semana": 50.0,
+    "ads_por_mes": 214,
+    "criativos_unicos_amostra": 7,
+    "unicos_por_semana": 7.0,
+    "duplicacao": 7.14,
+    "janela_valida": true,
+    "moedas": [
+     "USD"
+    ],
+    "headlines_ativas": [
+     "Only $149 a Pair",
+     "Two Pairs of Handcrafted Sneakers for Only $229!",
+     "Flash Sale: Now $149 (reg. $219)",
+     "Shop the Handcrafted Loafer Sale Now",
+     "Get 2 Pairs for Only $359!",
+     "Bundle Up and Save!",
+     "Promo ends soon"
+    ]
+   },
+   "catalogo": {
+    "produtos_validos": 248,
+    "produtos_calcado": 216,
+    "pct_calcado": 87,
+    "ticket_min": 22.0,
+    "ticket_mediana_calcado": 224.0,
+    "ticket_max": 329.0,
+    "moeda": "USD",
+    "primeiro_produto": "2019-10-04",
+    "ultimo_produto": "2026-07-03",
+    "tipos": {
+     "Casual Shoe": 83,
+     "Sneakers": 50,
+     "Boot": 47,
+     "Dress Shoe": 17,
+     "Slippers": 6
+    },
+    "campeao": {
+     "titulo": "Dean Oxfords - full-grain leather",
+     "preco": 239,
+     "ancora": null
+    }
+   },
+   "oferta": {
+    "core_usd": "219 a 269 (loafers 219-239, oxfords 239, chelsea 269)",
+    "promo_ativa": "Today's Deal: $149 a pair (novos modelos) - reg. $219",
+    "desconto_pct": 32,
+    "bundles": [
+     "2 pares por $359",
+     "2 sneakers por $229"
+    ],
+    "frete": "Frete e devolucao gratis nos EUA",
+    "garantia": "30-day money back guarantee",
+    "warranty": "1-Year warranty against defects",
+    "isca": "15% off na primeira compra (captura de e-mail / VIP list)",
+    "mecanismo": "MADE TO ORDER - cada par e produzido sob encomenda, o que permite preco menor sem estoque parado",
+    "urgencia": "Limited time offer / Promo ends soon"
+   },
+   "trafego_ver": "trafego-similarweb.json",
+   "stack": [
+    "Okendo",
+    "Klaviyo",
+    "Attentive",
+    "Gorgias",
+    "Triple Whale",
+    "Klarna",
+    "Afterpay",
+    "GTM",
+    "TikTok",
+    "Pinterest",
+    "Snapchat"
+   ],
+   "reviews": {
+    "contagem_verificada": null,
+    "app": "Okendo",
+    "obs": "Nenhuma contagem publica exposta no JSON-LD nem no widget. Nao foi possivel derivar pedidos."
+   },
+   "veredito": "OBSERVAR",
+   "por_que": "E o espelho quase exato da Fiorinni no mercado US: 87% do catalogo e calcado masculino de couro (derby, oxford, loafer, chelsea), ticket de catalogo $224, e roda apenas 7 criativos unicos por semana. Sobrevivencia de 97,6% significa que quase nada e descartado: a operacao achou o que funciona e mantem no ar. O playbook inteiro cabe em uma frase: um preco ancora, um desconto agressivo e dois bundles.",
+   "veredito_final": "OBSERVAR",
+   "modelo": "MARCA",
+   "nivel": null
+  },
+  "thursday": {
+   "nome": "Thursday Boot Company",
+   "dominio": "thursdayboots.com",
+   "pais_base": "US",
+   "page_id": "249533715240484",
+   "plataforma": "Shopify",
+   "wayback_primeira_captura": "2014-10-22",
+   "idade_dominio_anos": 11.7,
+   "midia": {
+    "ativos": 1456,
+    "historico": 2309,
+    "sobrevivencia_pct": 63.1,
+    "janela_amostra_dias": 8.93,
+    "ads_por_dia": 5.6,
+    "ads_por_semana": 39.2,
+    "ads_por_mes": 168,
+    "criativos_unicos_amostra": 27,
+    "unicos_por_semana": 21.2,
+    "duplicacao": 1.85,
+    "janela_valida": true,
+    "moedas": [
+     "USD"
+    ],
+    "headlines_ativas": [
+     "Thursday Boots | Highest Quality x Honest Prices",
+     "THURSDAY | 125,000+ 5-Star Reviews",
+     "The Captain - Black Coffee",
+     "The StormKing(R) Captain",
+     "The President - Mocha Suede",
+     "Thursdays | Comfortable x Versatile x Durable",
+     "The Western Collection"
+    ]
+   },
+   "catalogo": {
+    "produtos_validos": 220,
+    "produtos_calcado": 107,
+    "pct_calcado": 48,
+    "ticket_min": 18.0,
+    "ticket_mediana_calcado": 140.0,
+    "ticket_max": 349.0,
+    "moeda": "USD",
+    "primeiro_produto": "2025-06-06",
+    "ultimo_produto": "2026-07-17",
+    "tipos": {
+     "boots": 36,
+     "Shoes": 31,
+     "Sneakers": 26,
+     "Shoe Care": 6,
+     "Shirts": 5
+    },
+    "campeao": {
+     "titulo": "The Captain - Black Coffee (bota carro-chefe)",
+     "preco": 199,
+     "ancora": null
+    }
+   },
+   "oferta": {
+    "core_usd": "~199 (botas), catalogo de calcado com mediana 140",
+    "posicionamento": "Highest Quality x Honest Prices - ataca a margem das grifes",
+    "prova_social_no_anuncio": "125.000+ 5-Star Reviews",
+    "extensao": "Vende tambem jaquetas, camisas, meias e shoe care (52% do catalogo nao e calcado)"
+   },
+   "trafego_ver": "trafego-similarweb.json",
+   "stack": [
+    "Yotpo",
+    "Klaviyo",
+    "Attentive",
+    "Postscript",
+    "Rebuy",
+    "Pinterest",
+    "Snapchat"
+   ],
+   "reviews": {
+    "contagem_verificada": null,
+    "alegacao_home": 34537,
+    "alegacao_anuncio": "125.000+",
+    "app": "Yotpo",
+    "amostra_verificada": "60 reviews somando 4 produtos (piso, nao total)",
+    "DISCREPANCIA": "O anuncio alega 125.000+ reviews enquanto a propria home declara 34.537. Diferenca de 3,6x entre a peca de midia e o site. Nenhum dos dois foi confirmado por API. Nao derivei nenhum numero de pedidos a partir disso."
+   },
+   "veredito": "OBSERVAR",
+   "por_que": "1.456 anuncios ativos e 2,7M de visitas mensais colocam a Thursday fora do alcance de uma operacao entrante: o fosso e a marca construida em 11 anos, nao o criativo. Serve como referencia de posicionamento (preco honesto contra grife) e como prova de que o mercado US suporta ticket de $199 em bota de couro, mas nao como alvo de modelagem direta.",
+   "veredito_final": "OBSERVAR",
+   "modelo": "MARCA",
+   "nivel": null
+  },
+  "oswin-hyde": {
+   "nome": "Oswin Hyde",
+   "dominio": "oswinhyde.com",
+   "pais_base": "GB",
+   "page_id": "205854043356795",
+   "plataforma": "Shopify",
+   "wayback_primeira_captura": "2020-08-08",
+   "idade_dominio_anos": 5.9,
+   "midia": {
+    "ativos": 116,
+    "historico": 498,
+    "sobrevivencia_pct": 23.3,
+    "janela_amostra_dias": 28.93,
+    "ads_por_dia": 1.7,
+    "ads_por_semana": 12.1,
+    "ads_por_mes": 52,
+    "criativos_unicos_amostra": 14,
+    "unicos_por_semana": 3.4,
+    "duplicacao": 3.57,
+    "janela_valida": true,
+    "moedas": [
+     "GBP"
+    ],
+    "headlines_ativas": [
+     "Up To 65% Off With Code: EXTRA15",
+     "Made to be worn, not just admired.",
+     "Spring, simplified.",
+     "Pack One Pair. Wear Them Everywhere.",
+     "Winston Cherry / Winston Tan (catalogo dinamico)"
+    ]
+   },
+   "catalogo": {
+    "produtos_validos": 250,
+    "produtos_calcado": 131,
+    "pct_calcado": 52,
+    "ticket_min": 49.0,
+    "ticket_mediana_calcado": 89.0,
+    "ticket_max": 99.0,
+    "moeda": "GBP",
+    "primeiro_produto": "2025-05-26",
+    "ultimo_produto": "2026-07-18",
+    "tipos": {
+     "Shoes": 60,
+     "Loafers": 28,
+     "Sandals": 21,
+     "Boots": 14,
+     "Sneakers": 8
+    },
+    "campeao": {
+     "titulo": "Winston Tan - Leather Brogue Lace-up Smart Shoes",
+     "preco": 79,
+     "ancora": 120
+    }
+   },
+   "oferta": {
+    "core_gbp": "69 a 89, ancorado em 120 a 130",
+    "desconto_pct": "26% a 47% (declarado ate 65%)",
+    "cupom": "EXTRA15 - 15% adicional sobre o ja descontado",
+    "frete": "Frete gratis acima de GBP 75",
+    "garantia": "Hassle free returns / Satisfied or refunded (prazo exato nao publicado na home)",
+    "urgencia": "Nenhuma. Sem countdown, sem escassez, sem prazo de fim de promocao.",
+    "bundles": "Nenhum bundle ou multi-buy identificado"
+   },
+   "trafego_ver": "trafego-similarweb.json",
+   "stack": [
+    "Judge.me",
+    "Klaviyo",
+    "Triple Whale",
+    "Klarna"
+   ],
+   "reviews": {
+    "contagem_verificada": null,
+    "app": "Judge.me",
+    "obs": "API do Judge.me exige token do lojista. JSON-LD das PDPs nao expos aggregateRating."
+   },
+   "veredito": "MODELAR",
+   "por_que": "E a loja com o ticket mais proximo da Fiorinni: mediana GBP 89 contra R$ 389 (~GBP 55) da referencia, na mesma categoria de derby, brogue, oxford e loafer masculino. Roda a operacao inteira com 3,4 criativos unicos por semana e um unico mecanismo de oferta (ancora alta + cupom), sem bundle e sem urgencia. Prova que da para operar esse nicho no UK com estrutura pequena, e mostra exatamente onde ela deixa dinheiro na mesa.",
+   "veredito_final": "MODELAR",
+   "modelo": "DROPSHIPPING",
+   "nivel": "MEDIO"
+  },
+  "aurelien": {
+   "nome": "Aurélien",
+   "dominio": "aurelien.com",
+   "pais_base": "EU (FR/IT)",
+   "page_id": "361800763976306",
+   "plataforma": "custom (nao Shopify)",
+   "wayback_primeira_captura": "2001-04-01",
+   "idade_dominio_anos": null,
+   "nota_idade": "A captura de 2001 e do dominio, nao da marca. Nao usei isso como idade de operacao. A idade real da marca Aurelien nao foi verificada.",
+   "midia": {
+    "ativos": 539,
+    "historico": 8339,
+    "sobrevivencia_pct": 6.5,
+    "janela_amostra_dias": null,
+    "ads_por_dia": null,
+    "ads_por_semana": null,
+    "ads_por_mes": null,
+    "criativos_unicos_amostra": null,
+    "unicos_por_semana": null,
+    "duplicacao": null,
+    "janela_valida": false,
+    "lacuna_cadencia": "Terceira chamada (page_ids + ACTIVE + limit=50) nao executada para esta pagina. Priorizei as tres lojas com veredito de modelagem. Impacto: nao sei o ritmo de teste semanal da Aurelien, so o volume acumulado.",
+    "moedas": [
+     "EUR"
+    ],
+    "headlines_ativas": [
+     "Aurelien Driving Shoes",
+     "Discover our Yacht Loafers"
+    ]
+   },
+   "catalogo": {
+    "produtos_validos": null,
+    "pct_calcado": null,
+    "ticket_mediana_calcado": null,
+    "lacuna": "products.json bloqueado. Tentativas: /products.json (0 bytes), /collections/all/products.json (10 bytes), header check (sem assinatura Shopify). A loja nao roda Shopify, entao o endpoint nao existe. Nao raspei via Playwright por limite de tempo desta rodada."
+   },
+   "oferta": {
+    "lacuna": "Nao coletada. Sem catalogo estruturado e sem WebFetch bem-sucedido nesta rodada."
+   },
+   "trafego_ver": "trafego-similarweb.json",
+   "stack": [
+    "Klaviyo",
+    "Triple Whale",
+    "Klarna",
+    "GTM",
+    "TikTok"
+   ],
+   "reviews": {
+    "contagem_verificada": null
+   },
+   "veredito": "OBSERVAR",
+   "por_que": "8.339 anuncios no historico com apenas 6,5% sobrevivendo e o retrato de uma operacao que queima criativo em volume industrial. Isso exige orcamento e equipe de producao que uma entrada nao tem. Interessa como prova de que o mercado europeu de loafer/driving shoe masculino sustenta gasto pesado, mas o metodo dela nao e replicavel no seu porte.",
+   "veredito_final": "OBSERVAR",
+   "modelo": "MARCA",
+   "nivel": null
+  },
+  "girotti": {
+   "nome": "Girotti Custom-made shoes",
+   "dominio": "girotti.com",
+   "pais_base": "EU (RO/IT)",
+   "page_id": "1174043756018390",
+   "plataforma": "custom (nginx, nao Shopify)",
+   "captura_bloqueada": "O site devolve 403 Forbidden tanto para curl quanto para o Playwright. Nao foi possivel capturar print de home, PDP nem carrinho. So o print do SimilarWeb serve de evidencia visual.",
+   "wayback_primeira_captura": null,
+   "midia": {
+    "ativos": 383,
+    "historico": 1991,
+    "sobrevivencia_pct": 19.2,
+    "ads_por_dia": null,
+    "criativos_unicos_amostra": null,
+    "duplicacao": null,
+    "janela_valida": false,
+    "lacuna_cadencia": "Terceira chamada nao executada. Mesma priorizacao das lojas de modelagem.",
+    "moedas": [
+     "USD",
+     "EUR"
+    ]
+   },
+   "catalogo": {
+    "lacuna": "products.json bloqueado (146 e 548 bytes de resposta vazia). Plataforma propria."
+   },
+   "oferta": {
+    "modelo": "Custom-made / personalizacao total do sapato pelo cliente (cor, couro, sola, monograma)"
+   },
+   "trafego_ver": "trafego-similarweb.json",
+   "stack": [],
+   "veredito": "OBSERVAR",
+   "por_que": "Modelo de negocio diferente do da Fiorinni: sapato customizado sob medida, com configurador na PDP. Nao da para modelar com catalogo de fornecedor pronto, porque o valor esta na fabrica propria e no configurador. Vale como referencia de que personalizacao sustenta ticket alto nesse nicho.",
+   "veredito_final": "OBSERVAR",
+   "modelo": "MARCA",
+   "nivel": null
+  },
+  "scarosso": {
+   "nome": "Scarosso",
+   "dominio": "scarosso.com",
+   "pais_base": "IT/DE",
+   "page_id": "123229414402292",
+   "plataforma": "custom (nginx)",
+   "wayback_primeira_captura": "2010-11-27",
+   "idade_dominio_anos": 15.6,
+   "midia": {
+    "ativos": 55,
+    "historico": 763,
+    "sobrevivencia_pct": 7.2,
+    "ads_por_dia": null,
+    "duplicacao": null,
+    "janela_valida": false,
+    "lacuna_cadencia": "Terceira chamada nao executada.",
+    "moedas": [
+     "EUR"
+    ]
+   },
+   "catalogo": {
+    "lacuna": "products.json bloqueado (178 bytes)."
+   },
+   "trafego_ver": "trafego-similarweb.json",
+   "stack": [],
+   "veredito": "OBSERVAR",
+   "por_que": "Marca italiana estabelecida ha mais de uma decada, com sobrevivencia de criativo em 7,2%. Opera no mesmo estilo de produto da Fiorinni (loafer e sapato elegante italiano), mas no mercado EUR e com nome ja construido. Referencia de estetica e de nomenclatura de produto, nao de metodo de aquisicao.",
+   "veredito_final": "OBSERVAR",
+   "modelo": "MARCA",
+   "nivel": null
+  },
+  "divinch": {
+   "nome": "DiVinch",
+   "dominio": "NAO VERIFICADO",
+   "dominio_testado_e_invalidado": "divinch.com",
+   "ERRO_DE_METODO_CORRIGIDO": "Eu inferi o dominio pelo nome da marca em vez de extrair do link de saida do anuncio. O print da home provou o erro: divinch.com e uma pagina de dominio a venda ('divinch.com - Premium Virtual Real Estate'), nao a loja. Consequencia: os dados de plataforma (LiteSpeed), Wayback e trafego que eu havia coletado para esse dominio sao de outro site e foram DESCARTADOS. Os numeros de midia paga (36 ativos / 36 historico) continuam validos porque vieram do page_id, nao do dominio. Para achar o dominio real seria preciso decodificar o parametro 'u' do link l.facebook.com nos cards da Ad Library publica, o que nao foi feito nesta rodada.",
+   "pais_base": "US",
+   "page_id": "101560568049161",
+   "plataforma": "NAO VERIFICADA",
+   "wayback_primeira_captura": null,
+   "midia": {
+    "ativos": 36,
+    "historico": 36,
+    "sobrevivencia_pct": 100.0,
+    "ads_por_dia": null,
+    "duplicacao": null,
+    "janela_valida": false,
+    "lacuna_cadencia": "Terceira chamada nao executada.",
+    "moedas": [
+     "USD"
+    ],
+    "headlines_ativas": [
+     "Not Your Ordinary Dress Shoe",
+     "Men's Crocodile Leather Loafers",
+     "Black Python Oxford"
+    ]
+   },
+   "catalogo": {
+    "lacuna": "products.json indisponivel (nao e Shopify)."
+   },
+   "trafego_ver": "trafego-similarweb.json",
+   "stack": [],
+   "veredito": "OBSERVAR",
+   "por_que": "Sobrevivencia de 100% com 36 anuncios e historico igual ao ativo: a operacao comecou agora e ainda nao descartou nada. E cedo demais para dizer se funciona. O angulo dela e exotico (crocodilo, python) e mira ticket alto, o que e um territorio adjacente ao da Fiorinni, nao o mesmo. Vale revisitar em 60 dias: se os 36 continuarem ativos, validou.",
+   "veredito_final": "OBSERVAR",
+   "modelo": "DROPSHIPPING",
+   "nivel": null
+  },
+  "carrucci": {
+   "nome": "Carrucci Shoes",
+   "dominio": "NAO VERIFICADO",
+   "dominio_testado_e_invalidado": "carruccishoes.com",
+   "ERRO_DE_METODO_CORRIGIDO": "Mesmo erro da DiVinch: dominio inferido pelo nome da marca. O print da home devolveu uma pagina do Google, nao a loja. Os dados de Wayback (2024-06-19) e plataforma referentes a esse dominio foram DESCARTADOS. Os 19 ativos / 19 historico continuam validos porque vieram do page_id.",
+   "pais_base": "US",
+   "page_id": "404942142894402",
+   "plataforma": "NAO VERIFICADA",
+   "wayback_primeira_captura": null,
+   "midia": {
+    "ativos": 19,
+    "historico": 19,
+    "sobrevivencia_pct": 100.0,
+    "ads_por_dia": null,
+    "duplicacao": null,
+    "janela_valida": false,
+    "lacuna_cadencia": "Terceira chamada nao executada.",
+    "moedas": [
+     "USD"
+    ],
+    "headlines_ativas": [
+     "Buy Men's Designer Dress Shoes Online",
+     "Burnished Wholecut Loafer Lightweight Sole",
+     "Lug Sole Chelsea Boot with Wingtip Toe",
+     "Men's Patina Chelsea Boot"
+    ]
+   },
+   "catalogo": {
+    "lacuna": "products.json indisponivel (nao e Shopify)."
+   },
+   "trafego_ver": "trafego-similarweb.json",
+   "stack": [],
+   "veredito": "IGNORAR",
+   "por_que": "19 anuncios ativos e abaixo do corte de 25 do gate de eliminacao. Historico igual ao ativo indica que nunca escalou nem otimizou. Catalogo bate com a categoria (wholecut, chelsea, patina), mas nao ha evidencia de operacao com orcamento relevante.",
+   "veredito_final": "IGNORAR",
+   "modelo": "DROPSHIPPING",
+   "nivel": null
+  },
+  "goodwin-smith": {
+   "nome": "Goodwin Smith",
+   "dominio": "goodwinsmith.co.uk",
+   "pais_base": "GB",
+   "page_id": "273258669477774",
+   "plataforma": "Shopify",
+   "wayback_primeira_captura": "2013-06-15",
+   "idade_dominio_anos": 13.1,
+   "midia": {
+    "ativos": 19,
+    "historico": 162,
+    "sobrevivencia_pct": 11.7,
+    "ads_por_dia": null,
+    "duplicacao": null,
+    "janela_valida": false,
+    "lacuna_cadencia": "Terceira chamada nao executada.",
+    "moedas": [
+     "GBP"
+    ],
+    "headlines_ativas": [
+     "MEN'S LOAFERS",
+     "MARGOT BROWN SUEDE LOAFER (feminino)",
+     "MARGOT TAN SUEDE LOAFER (feminino)"
+    ]
+   },
+   "catalogo": {
+    "produtos_validos": 69,
+    "produtos_calcado": 53,
+    "pct_calcado": 76,
+    "ticket_min": 275.0,
+    "ticket_mediana_calcado": 300.0,
+    "ticket_max": 695.0,
+    "moeda": "GBP",
+    "RESSALVA": "O ticket lido no products.json (mediana GBP 300, max GBP 695) esta muito acima do posicionamento publico conhecido da marca e o catalogo contem 26 entradas com codigo de SKU no lugar do titulo e preco de GBP 1. Ha forte suspeita de que o feed exposto seja de atacado ou esteja corrompido. NAO usei este ticket em nenhuma comparacao nem em nenhum calculo financeiro.",
+    "tipos": {
+     "(vazio)": 26,
+     "Loafers": 16,
+     "Trainers": 4,
+     "Shoes": 3,
+     "Monk Straps": 2
+    }
+   },
+   "trafego_ver": "trafego-similarweb.json",
+   "stack": [
+    "Judge.me",
+    "Klarna",
+    "Pinterest",
+    "Snapchat",
+    "TikTok"
+   ],
+   "reviews": {
+    "contagem_verificada": null,
+    "alegacao_home": 3233,
+    "app": "Judge.me",
+    "obs": "Alegacao de home, nao verificada por API. Nao derivei pedidos."
+   },
+   "veredito": "IGNORAR",
+   "por_que": "19 anuncios ativos, abaixo do corte de 25. Alem disso os tres criativos ativos que consegui ler promovem loafer FEMININO (linha MARGOT), o que tira a loja do avatar do projeto. O catalogo tem ticket inconsistente e nao e confiavel. Nao serve nem de referencia de preco.",
+   "veredito_final": "IGNORAR",
+   "modelo": "MARCA",
+   "nivel": null
+  },
+  "stepthetop": {
+   "nome": "Stepthetop",
+   "dominio": "stepthetop.com",
+   "pais_base": "US",
+   "page_id": "704853672704433",
+   "plataforma": "Shopify",
+   "wayback_primeira_captura": null,
+   "midia": {
+    "ativos": 37,
+    "historico": 639,
+    "sobrevivencia_pct": 5.8,
+    "ads_por_dia": null,
+    "duplicacao": null,
+    "janela_valida": false,
+    "moedas": [
+     "USD"
+    ],
+    "headlines_ativas": [
+     "Comfort For Long Days On Your Feet",
+     "Men's Casual Leather Fashion Loafers - Slip-On, Waterproof, Wide Toe Box with Arch Support"
+    ]
+   },
+   "catalogo": {
+    "amostra_produto_campeao": [
+     {
+      "titulo": "The 2-Second Shoe | Zero Bending, Zero Lacing | Podiatrist-Grade",
+      "preco": 51.99
+     },
+     {
+      "titulo": "The No-Bend Shoe | Orthopedic Support | Wide Toe | 60-Day Comfort",
+      "preco": 51.99
+     },
+     {
+      "titulo": "The No-Lace Boot | Zip In, Stand All Day",
+      "preco": 51.99
+     },
+     {
+      "titulo": "(Medical Certification) Men's Orthopedic Genuine Leather Shoes",
+      "preco": 45.99
+     }
+    ]
+   },
+   "stack": [
+    "Judge.me",
+    "Loox",
+    "Vitals",
+    "Recharge",
+    "Klarna",
+    "TikTok",
+    "Pinterest"
+   ],
+   "reviews": {
+    "contagem_verificada": null,
+    "alegacao_home": 138,
+    "obs": "Alegacao de home, nao verificada."
+   },
+   "veredito": "FORA DO ESCOPO",
+   "por_que": "Entrou na amostra pelo termo 'mens leather loafers', mas o catalogo real e calcado ORTOPEDICO e de conforto: 'The No-Bend Shoe', 'Podiatrist-Grade', 'Medical Certification', 'Orthopedic Support', com ticket de $45 a $52. Isso e outro nicho, com outro comprador (dor fisica) e outro ticket. Nao usei esta loja em nenhuma comparacao de ticket, em nenhuma media do nicho e em nenhuma recomendacao da estrategia.",
+   "veredito_final": "FORA DO ESCOPO",
+   "modelo": null,
+   "nivel": null
+  }
+ },
+ "contaminacao_da_amostra": {
+  "descricao": "Duas fontes de ruido relevantes apareceram neste levantamento e ficam registradas porque distorcem qualquer leitura automatica do nicho.",
+  "casos": [
+   "O termo de situacao 'mens dress shoes office work all day comfort' devolveu 380 anuncios, todos de audioserie romantica (Pocket FM, Lereader, Daily Drama Clip) e suplemento. Zero de calcado.",
+   "A Stepthetop entrou por palavra-chave de loafer mas vende calcado ortopedico de $52. Marcada FORA DO ESCOPO.",
+   "Diversos resultados eram revendedor de marca alheia (Amazon, Ruze Shoes, TOWER London, LITB, LimeRoad) ou vendedor individual de marketplace (perfis pessoais revendendo Alden, Ferragamo, Johnston & Murphy). Todos eliminados pelo criterio de marca propria e loja propria."
+  ]
+ },
+ "google_trends": {
+  "nota": "Google Trends, termo indice 0-100. today 12-m (semanal). Delta = media ult. 3 meses vs primeiros 3 meses. RESSALVA: parte do aumento pode ser sazonal (formatura/casamento no verao do hemisferio norte).",
+  "tendencia_us_12m": {
+   "italian leather shoes": {
+    "ini": 1.1,
+    "fim": 8.5,
+    "delta_pct": 685.7
+   },
+   "mens dress shoes": {
+    "ini": 25.8,
+    "fim": 44.1,
+    "delta_pct": 71.0
+   },
+   "mens leather loafers": {
+    "ini": 2.6,
+    "fim": 5.5,
+    "delta_pct": 111.8
+   }
+  },
+  "demanda_media_por_pais_dress_shoes": {
+   "US": 34.9,
+   "AU": 67.8,
+   "GB": 49.5,
+   "CA": 59.7,
+   "NZ": 11.6
+  },
+  "data": "2026-07-20",
+  "ressalva_geo": "O indice por pais e normalizado DENTRO de cada pais (0-100), entao mede intensidade relativa de interesse, NAO volume absoluto comparavel entre paises. O volume absoluto de mercado vem da contagem de anuncios na Ad Library."
+ }
 }
